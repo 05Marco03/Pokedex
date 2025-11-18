@@ -1,0 +1,15 @@
+<div class="card">
+  <div class="id">#{{ pokemon.id | number:'3.0' }}</div>
+
+  <div class="fav-btn" (click)="toggleFavorite($event)">
+    <div class="circle" [class.active]="isFavorite"></div>
+  </div>
+
+  <img [src]="pokemon.image" [alt]="pokemon.name">
+
+  <h3>{{ pokemon.name }}</h3>
+
+  <div class="types">
+    <span class="type-pill" *ngFor="let t of pokemon.types">{{ t }}</span>
+  </div>
+</div>

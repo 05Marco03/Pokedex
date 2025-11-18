@@ -1,0 +1,19 @@
+<app-header
+  (search)="onSearch($event)"
+  (filterType)="onFilterType()"
+  (tabChange)="onTabChange($event)"
+></app-header>
+
+<div class="summary">
+  <ng-container *ngIf="filtered$ | async as list">
+    <h3>LISTA DE POKEMON ({{ list.length }} de 200)</h3>
+
+    <div class="grid">
+      <app-pokemon-card
+        *ngFor="let p of list"
+        [pokemon]="p"
+        (toggle)="onToggleFavorite($event)"
+      ></app-pokemon-card>
+    </div>
+  </ng-container>
+</div>

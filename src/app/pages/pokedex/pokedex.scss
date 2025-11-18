@@ -1,0 +1,27 @@
+.header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding: 12px;
+  background: #e53935; // tu rojo del header
+  color: white;
+}
+
+.controls input {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: none;
+  width: 320px;
+}
+
+.summary {
+  padding: 20px;
+  text-align: center;
+}
+
+.grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+}

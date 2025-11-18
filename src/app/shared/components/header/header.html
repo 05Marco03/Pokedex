@@ -1,0 +1,40 @@
+<header class="header">
+  <div class="header-left">
+    <h1 class="logo">POKEDEX</h1>
+  </div>
+
+  <div class="header-center">
+    <input
+      type="text"
+      [(ngModel)]="searchTerm"
+      (input)="onSearchInput()"
+      placeholder="Buscar por nombre o ID"
+    />
+
+    <button class="btn-type" (click)="onFilterByType()">
+      Buscar por tipo
+    </button>
+  </div>
+
+  <div class="header-tabs">
+    <button
+      class="tab"
+      [class.active]="activeTab === 'todos'"
+      (click)="changeTab('todos')"
+    >
+      TOD0S
+    </button>
+
+    <button
+      class="tab"
+      [class.active]="activeTab === 'favoritos'"
+      (click)="changeTab('favoritos')"
+    >
+      FAVORITOS
+    </button>
+  </div>
+
+  <div class="header-right">
+    <div class="darkbtn"></div>
+  </div>
+</header>
